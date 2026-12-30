@@ -1,0 +1,9 @@
+Gulel Airlines
+
+Slingshot seat 7A from Bengaluru to Mumbai, steer through four rings above the clouds and bring one very nervous passenger down gently.
+
+Use a modern browser with WebGL 2 enabled. On a phone, turn to landscape. No installation, payment or account needed.
+
+Aim with A and D or the arrow keys. Hold Space to pull and release inside the green band. Steer in flight and hold Glide or Space at touchdown.
+
+Use Glide after the peak if you are short. Release once in range, centre the seat on the painted zone and hold Glide for touchdown.
